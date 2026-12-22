@@ -67,11 +67,18 @@ jobs:
 
       - name: Generate synthetic data
         run: python -m python.generators.run --scale "$DATA_SCALE" --out "$DATA_DIR"
-
       - name: Create database objects
         run: |
           set -o pipefail
-          python -m python.utilities.deploy 2>&1 | tee results/deploy.log
+          export MSSQL_HOST=127.0.0.1
+          echo "MSSQL_HOST=$MSSQL_HOST" >> "$GITHUB_ENV"
+          # Wait for a login from the runner itself, not only from inside the container.
+          for attempt in $(seq 1 12); do
+            python -c "from python.utilities.sqlserver import connect; connect('master').close()" && break
+            sleep 5
+          done
+          python -m python.utilities.deploy 2>&1 | tee results/deploy.log \
+            || { docker logs --tail 40 sqlserver; exit 1; }
 
       - name: Load data and validate inbound rows
         run: |
