@@ -1,0 +1,51 @@
+client_id,client_name,industry,location,client_since,client_status,updated_at,is_deleted
+1,"Rodriguez, Figueroa and Sanchez",Education,"Lake Curtis, WA",2006-12-14,Active,2006-12-14 09:42:20,0
+2,"Miller, Henderson and Johnson",Manufacturing,"East William, AK",2009-11-27,Active,2009-11-27 08:28:59,0
+3,"Gonzalez, Santos and Gardner",Manufacturing,"South Bridget, AS",2017-08-03,Active,2017-08-03 17:55:13,0
+4,Blake and Sons,Manufacturing,"Petersonberg, IL",2014-05-30,Active,2014-05-30 13:03:51,0
+5,Garcia-James,Technology,"Melanieview, AS",2023-02-26,Active,2023-02-26 10:54:23,0
+6,Blair PLC,Education,"South Christianport, MP",2020-08-29,Active,2020-08-29 10:49:49,0
+7,"Montgomery, Hensley and Ray",Retail,"North Donnaport, CO",2009-10-30,Active,2009-10-30 14:54:58,0
+8,Delacruz Group,Retail,"Shawnstad, GA",2007-03-04,Active,2007-03-04 12:48:55,0
+9,Kelly-Santiago,Technology,"New Cynthiaside, VA",2023-02-07,Active,2023-02-07 17:45:42,0
+10,Martin Group,Education,"Veronicaside, IN",2007-10-20,Active,2007-10-20 13:20:13,0
+11,"Nguyen, Tate and Brown",Retail,"Port Leslieview, CA",2023-08-09,Active,2023-08-09 09:15:58,0
+12,Gentry PLC,Manufacturing,"Jasonfort, MO",2006-01-11,Active,2006-01-11 09:27:09,0
+13,"Ellis, Baker and Wright",Manufacturing,"Juliechester, MH",2024-03-08,Inactive,2024-03-08 14:55:11,0
+14,"Ross, Robinson and Bright",Real Estate,"Daviston, VI",2011-03-28,Active,2011-03-28 14:38:29,0
+15,Hernandez and Sons,Retail,"Carlsonfurt, MS",2008-08-25,Active,2008-08-25 12:51:36,0
+16,"Ferrell, Rice and Maddox",Healthcare,"Lake Jenniferside, WV",2020-09-28,Active,2020-09-28 11:06:55,0
+17,Mack-Peterson,Manufacturing,"Ryanmouth, AL",2016-12-24,Active,2016-12-24 14:54:27,0
+18,"Liu, Baker and Mason",Manufacturing,"New Rita, VI",2011-01-21,Active,2011-01-21 09:01:05,0
+19,"Evans, Fowler and Lynch",Technology,"West Kathryn, ND",2010-02-20,Active,2010-02-20 15:18:10,0
+20,"Sellers, George and Burns",Healthcare,"West Natashaport, IA",2011-01-03,Active,2011-01-03 13:43:42,0
+21,Allen PLC,Real Estate,"North Jessicaland, WV",2009-10-08,Active,2009-10-08 16:21:11,0
+22,"Cannon, Anderson and Alvarez",Energy,"West Allison, PA",2008-03-16,Active,2008-03-16 17:48:42,0
+23,Brandt-Hickman,Education,"Lake Larry, TN",2010-11-23,Inactive,2010-11-23 15:16:15,0
+24,"Brooks, Lam and Hayes",Manufacturing,"East Caleb, AK",2013-02-13,Inactive,2013-02-13 10:31:05,0
+25,"Spencer, Chapman and Smith",Real Estate,"East Carloston, VI",2016-06-06,Active,2016-06-06 08:51:27,0
+26,Jones-Young,Healthcare,"Lewisberg, VA",2024-04-25,Active,2024-04-25 10:54:44,0
+27,"Johnston, Sanchez and Kennedy",Education,"Leeville, TN",2022-10-07,Active,2022-10-07 15:00:16,0
+28,Gomez-Jenkins,Real Estate,"Lake Deniseville, AR",2013-07-24,Active,2013-07-24 08:12:32,0
+29,Chandler-Mcbride,Healthcare,"East Jamesside, NV",2020-04-04,Active,2020-04-04 17:46:30,0
+30,Henderson LLC,Energy,"Wrightland, NV",2021-11-04,Active,2021-11-04 14:11:33,0
+31,"Garcia, Pearson and Fernandez",Energy,"North Sarabury, GA",2007-07-03,Active,2007-07-03 16:15:35,0
+32,Tucker-Lewis,Energy,"Barreraburgh, MS",2005-01-27,Inactive,2005-01-27 11:15:08,0
+33,Galloway LLC,Healthcare,"Mitchellside, TN",2016-05-21,Inactive,2016-05-21 13:25:58,0
+34,"Tucker, Lee and Robinson",Manufacturing,"New Jillton, WA",2023-11-17,Active,2023-11-17 10:56:27,0
+35,Brown-Silva,Technology,"North Susan, CO",2017-02-05,Active,2017-02-05 16:53:41,0
+36,Jones Inc,Healthcare,"South David, FM",2005-06-09,Inactive,2005-06-09 13:35:53,0
+37,"Sanchez, Wheeler and Harvey",Technology,"Sandovalshire, NC",2010-05-16,Active,2010-05-16 09:26:01,0
+38,Donovan-Harris,Real Estate,"Johnfurt, DC",2006-12-03,Active,2006-12-03 17:41:51,0
+39,"Brewer, Bryant and Hickman",Financial Services,"North Stephenshire, CT",2022-03-06,Active,2022-03-06 16:39:08,0
+40,Medina PLC,Financial Services,"Davidstad, FM",2026-03-28,Active,2026-03-28 15:42:10,0
+41,Suarez LLC,Manufacturing,"Ericside, VT",2026-08-19,Inactive,2026-08-19 11:39:42,0
+42,Carr-Archer,Energy,"Lake Lisaport, TN",2020-12-28,Active,2020-12-28 14:47:52,0
+43,Mcmillan and Sons,Real Estate,"Darrellville, WA",2014-10-29,Active,2014-10-29 12:05:25,0
+44,"Moore, Campbell and Clark",Retail,"Jamesview, NY",2006-06-09,Active,2006-06-09 12:11:20,0
+45,King-Odonnell,Manufacturing,"North Cynthiaview, AZ",2018-03-14,Active,2018-03-14 09:04:18,0
+46,Cook and Sons,Healthcare,"Evanmouth, OH",2010-02-19,Inactive,2010-02-19 14:00:54,0
+47,"Patterson, Smith and Jones",Manufacturing,"New Barry, MN",2006-08-04,Active,2006-08-04 16:50:12,0
+48,"Tran, Jordan and Williams",Financial Services,"Rachelton, MH",2009-10-22,Active,2009-10-22 16:36:16,0
+49,Clark-Wright,Real Estate,"West Kimberlychester, RI",2010-06-14,Active,2010-06-14 11:27:58,0
+50,"Moore, Spears and Hancock",Healthcare,"South Angel, WA",2007-02-12,Active,2007-02-12 14:26:59,0

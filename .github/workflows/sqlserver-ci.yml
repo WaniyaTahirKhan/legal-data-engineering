@@ -1,0 +1,98 @@
+name: SQL Server integration
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      scale:
+        description: Data size (1.0 is full volume)
+        type: choice
+        options: ["0.02", "0.2", "1.0"]
+        default: "0.02"
+
+permissions:
+  contents: read
+
+jobs:
+  integration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      DATA_SCALE: ${{ inputs.scale || '0.02' }}
+      DATA_DIR: data/raw
+      REQUIRE_SQLSERVER: "1"
+      SQL_IMAGE: mcr.microsoft.com/mssql/server:2022-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          if ! odbcinst -q -d | grep -q "ODBC Driver 18"; then
+            curl -sSL -O https://packages.microsoft.com/config/ubuntu/24.04/packages-microsoft-prod.deb
+            sudo dpkg -i packages-microsoft-prod.deb
+            sudo apt-get update
+            sudo ACCEPT_EULA=Y apt-get install -y msodbcsql18 unixodbc
+          fi
+
+      - name: Unit tests
+        run: |
+          mkdir -p results
+          pytest --ignore=tests/integration --junitxml=results/unit.xml
+
+      - name: Start SQL Server Developer
+        run: |
+          password="Ci1!$(openssl rand -hex 16)"
+          echo "::add-mask::$password"
+          echo "MSSQL_SA_PASSWORD=$password" >> "$GITHUB_ENV"
+          # ACCEPT_EULA=Y accepts Microsoft's SQL Server license terms.
+          docker run -d --name sqlserver -p 127.0.0.1:1433:1433 \
+            -e ACCEPT_EULA=Y -e MSSQL_PID=Developer -e MSSQL_SA_PASSWORD="$password" \
+            "$SQL_IMAGE"
+          for attempt in $(seq 1 60); do
+            if docker exec sqlserver /opt/mssql-tools18/bin/sqlcmd \
+                 -C -S localhost -U sa -P "$password" -b -Q "SELECT 1" >/dev/null 2>&1; then
+              echo "ready after $attempt attempts"; exit 0
+            fi
+            sleep 3
+          done
+          echo "SQL Server did not become ready"; docker logs sqlserver; exit 1
+
+      - name: Generate synthetic data
+        run: python -m python.generators.run --scale "$DATA_SCALE" --out "$DATA_DIR"
+
+      - name: Create database objects
+        run: |
+          set -o pipefail
+          python -m python.utilities.deploy 2>&1 | tee results/deploy.log
+
+      - name: Load data and validate inbound rows
+        run: |
+          set -o pipefail
+          python -m python.utilities.load "$DATA_DIR" 2>&1 | tee results/load.log
+
+      - name: Integration tests
+        run: pytest tests/integration -v --junitxml=results/integration.xml 2>&1 | tee results/integration.log; exit ${PIPESTATUS[0]}
+
+      - name: Summarize and collect logs
+        if: always()
+        run: |
+          mkdir -p results
+          docker logs sqlserver > results/sqlserver.log 2>&1 || true
+          cp "$DATA_DIR/summary.json" results/data_summary.json || true
+          python -m python.utilities.ci_summary || true
+          cat results/summary.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: sqlserver-results-${{ github.run_number }}
+          path: results/
+          if-no-files-found: warn

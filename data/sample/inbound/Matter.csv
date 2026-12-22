@@ -1,0 +1,18 @@
+matter_id,client_id,lead_attorney_id,practice_area,matter_type,matter_status,open_date,close_date,updated_at,is_deleted
+103,29,3,Real Estate,Dispute,Open,2026-12-06,,2026-12-06 12:47:48,0
+107,35,3,Real Estate,Dispute,OPEN  ,2026-12-06,,2026-12-06 12:45:13,0
+91,3,11,Real Estate,Compliance,Closed,2025-10-24,2026-05-24,2026-12-06 10:35:20,0
+114,999999999,7,Intellectual Property,Dispute,Open,2026-12-12,,2026-12-12 17:59:07,0
+106,,2,Mergers and Acquisitions,Transaction,Open,2026-12-01,,2026-12-01 11:24:04,0
+49,23,35,Real Estate,Transaction,Closed,2022-04-14,2022-09-01,2026-12-07 09:55:14,0
+115,14,2,Mergers and Acquisitions,Advisory,Lost,2026-12-07,,2026-12-07 17:25:50,0
+108,13,4,Finance,Compliance,Open,2099-01-01,,2026-12-10 10:45:22,0
+109,999999999,5,Litigation,Regulatory,Open,2026-12-04,,2026-12-04 08:47:53,0
+104,1,4,Finance,Compliance,Open,2026-12-13,,2026-12-13 15:07:11,0
+112,20,8,Tax,Regulatory,OPEN  ,2026-12-11,,2026-12-11 10:44:11,0
+113,49,5,Litigation,Advisory,Open,2099-01-01,,2026-12-12 16:45:18,0
+111,,4,Finance,Advisory,Open,2026-12-06,,2026-12-06 12:03:53,0
+102,38,2,Mergers and Acquisitions,Advisory,Open,2026-12-01,,2026-12-01 08:25:56,0
+110,31,2,Mergers and Acquisitions,Dispute,Lost,2026-12-12,,2026-12-12 12:58:29,0
+101,7,1,Corporate,Regulatory,Open,2026-12-04,,2026-12-04 09:06:17,0
+105,13,7,Intellectual Property,Regulatory,Open,2026-12-02,,2026-12-02 11:59:47,0

@@ -1,0 +1,101 @@
+matter_id,client_id,lead_attorney_id,practice_area,matter_type,matter_status,open_date,close_date,updated_at,is_deleted
+1,46,21,Litigation,Advisory,Closed,2023-11-04,2026-07-30,2026-07-30 09:58:24,0
+2,4,30,Labor and Employment,Advisory,Closed,2025-05-06,2025-12-05,2025-12-05 17:27:53,0
+3,45,20,Finance,Advisory,On Hold,2026-07-10,,2026-07-10 13:28:01,0
+4,37,30,Labor and Employment,Regulatory,Closed,2024-11-04,2026-05-08,2026-05-08 17:58:29,0
+5,32,30,Labor and Employment,Transaction,Open,2026-09-04,,2026-09-04 13:39:03,0
+6,15,9,Corporate,Advisory,Closed,2023-04-06,2023-06-25,2023-06-25 09:56:25,0
+7,4,8,Tax,Compliance,Closed,2026-05-14,2026-09-15,2026-09-15 17:11:21,0
+8,29,27,Real Estate,Regulatory,Closed,2024-05-23,2025-03-15,2025-03-15 09:24:37,0
+9,19,22,Labor and Employment,Regulatory,Closed,2026-01-01,2026-05-15,2026-05-15 14:01:24,0
+10,33,28,Finance,Regulatory,Closed,2025-01-16,2025-10-12,2025-10-12 08:06:26,0
+11,37,23,Intellectual Property,Regulatory,Closed,2023-12-22,2025-11-22,2025-11-22 10:19:24,0
+12,45,39,Intellectual Property,Regulatory,Closed,2025-06-28,2025-07-12,2025-07-12 13:57:33,0
+13,33,31,Intellectual Property,Transaction,Closed,2023-03-10,2023-09-24,2023-09-24 09:14:56,0
+14,27,9,Corporate,Regulatory,Closed,2026-05-19,2026-06-09,2026-06-09 12:39:53,0
+15,18,10,Mergers and Acquisitions,Advisory,Closed,2026-04-20,2026-07-21,2026-07-21 13:29:24,0
+16,5,17,Corporate,Regulatory,Open,2026-10-08,,2026-10-08 09:55:16,0
+17,18,16,Tax,Compliance,Closed,2024-06-06,2025-10-24,2025-10-24 12:53:09,0
+18,7,18,Mergers and Acquisitions,Dispute,Closed,2023-10-23,2026-03-30,2026-03-30 11:18:37,0
+19,21,21,Litigation,Advisory,Closed,2024-09-25,2025-05-03,2025-05-03 12:23:37,0
+20,28,40,Tax,Compliance,Open,2026-01-14,,2026-01-14 14:43:04,0
+21,29,39,Intellectual Property,Transaction,Closed,2024-08-27,2025-09-10,2025-09-10 13:44:39,0
+22,45,11,Real Estate,Dispute,Closed,2022-09-02,2026-10-18,2026-10-18 11:15:59,0
+23,32,19,Real Estate,Dispute,Closed,2023-09-12,2025-05-20,2025-05-20 11:21:22,0
+24,2,8,Tax,Advisory,Closed,2022-04-16,2026-03-02,2026-03-02 12:31:05,0
+25,29,28,Finance,Transaction,Closed,2022-08-31,2024-08-23,2024-08-23 12:49:03,0
+26,38,35,Real Estate,Advisory,Closed,2025-09-14,2025-12-09,2025-12-09 12:14:57,0
+27,39,28,Finance,Advisory,Closed,2023-06-26,2024-09-14,2024-09-14 11:01:13,0
+28,37,29,Litigation,Compliance,Open,2026-06-12,,2026-06-12 08:43:32,0
+29,26,5,Litigation,Dispute,Closed,2024-06-03,2024-12-15,2024-12-15 11:18:14,0
+30,4,8,Tax,Dispute,Closed,2025-04-13,2026-08-30,2026-08-30 15:17:24,0
+31,40,22,Labor and Employment,Advisory,Open,2026-07-25,,2026-07-25 11:24:53,0
+32,18,32,Tax,Advisory,Closed,2024-11-27,2026-03-30,2026-03-30 12:21:22,0
+33,10,33,Corporate,Transaction,Closed,2025-12-24,2026-06-29,2026-06-29 17:04:21,0
+34,19,40,Tax,Dispute,Open,2026-01-07,,2026-01-07 17:14:35,0
+35,32,37,Litigation,Regulatory,Closed,2023-07-02,2023-12-16,2023-12-16 13:51:28,0
+36,15,15,Intellectual Property,Advisory,Open,2026-11-16,,2026-11-16 10:17:53,0
+37,16,26,Mergers and Acquisitions,Regulatory,Closed,2024-10-25,2025-05-15,2025-05-15 17:50:56,0
+38,30,13,Litigation,Advisory,Closed,2022-03-15,2022-04-20,2022-04-20 13:54:18,0
+39,44,11,Real Estate,Regulatory,Open,2026-06-19,,2026-06-19 10:36:19,0
+40,33,24,Tax,Compliance,Closed,2023-04-21,2024-09-10,2024-09-10 13:26:45,0
+41,4,13,Litigation,Advisory,Open,2025-08-01,,2025-08-01 15:12:19,0
+42,32,25,Corporate,Advisory,Closed,2023-07-17,2024-09-07,2024-09-07 08:43:03,0
+43,43,14,Labor and Employment,Transaction,Closed,2023-09-25,2023-10-12,2023-10-12 12:40:40,0
+44,25,6,Labor and Employment,Advisory,Open,2026-08-16,,2026-08-16 12:48:51,0
+45,50,37,Litigation,Compliance,Closed,2025-01-03,2025-11-03,2025-11-03 13:58:16,0
+46,48,32,Tax,Transaction,Closed,2025-06-03,2026-11-07,2026-11-07 17:47:08,0
+47,14,23,Intellectual Property,Transaction,Closed,2022-10-05,2023-08-04,2023-08-04 16:04:17,0
+48,7,30,Labor and Employment,Transaction,Open,2024-06-29,,2024-06-29 08:23:19,0
+49,23,35,Real Estate,Transaction,Closed,2022-04-14,2022-09-01,2022-09-01 10:21:59,0
+50,2,9,Corporate,Regulatory,Open,2025-01-11,,2025-01-11 17:34:37,0
+51,47,6,Labor and Employment,Advisory,Closed,2022-08-21,2023-07-11,2023-07-11 09:06:26,0
+52,24,26,Mergers and Acquisitions,Compliance,Closed,2024-09-07,2025-06-12,2025-06-12 17:58:57,0
+53,49,29,Litigation,Transaction,Closed,2025-12-29,2026-08-26,2026-08-26 15:31:59,0
+54,33,18,Mergers and Acquisitions,Advisory,Closed,2023-11-26,2024-08-07,2024-08-07 15:51:43,0
+55,18,17,Corporate,Advisory,Closed,2022-07-17,2024-10-30,2024-10-30 17:14:13,0
+56,31,4,Finance,Regulatory,Closed,2023-03-12,2024-08-28,2024-08-28 08:28:40,0
+57,9,19,Real Estate,Advisory,Open,2025-06-01,,2025-06-01 10:34:57,0
+58,39,28,Finance,Transaction,Open,2026-02-26,,2026-02-26 10:51:56,0
+59,30,18,Mergers and Acquisitions,Regulatory,Closed,2026-03-26,2026-04-21,2026-04-21 10:01:07,0
+60,5,40,Tax,Transaction,Closed,2023-08-04,2025-02-22,2025-02-22 10:29:53,0
+61,2,2,Mergers and Acquisitions,Advisory,Closed,2026-04-15,2026-10-03,2026-10-03 15:13:42,0
+62,26,25,Corporate,Transaction,Closed,2026-10-31,2026-11-22,2026-11-22 16:22:32,0
+63,11,10,Mergers and Acquisitions,Dispute,Open,2026-08-31,,2026-08-31 12:02:00,0
+64,10,34,Mergers and Acquisitions,Dispute,Closed,2023-11-14,2023-12-24,2023-12-24 11:35:28,0
+65,42,10,Mergers and Acquisitions,Regulatory,Closed,2022-12-22,2023-03-15,2023-03-15 09:14:35,0
+66,43,37,Litigation,Advisory,Closed,2024-08-18,2025-12-31,2025-12-31 14:42:45,0
+67,19,34,Mergers and Acquisitions,Compliance,Closed,2026-08-31,2026-10-10,2026-10-10 10:44:46,0
+68,43,6,Labor and Employment,Dispute,Closed,2022-05-07,2022-07-01,2022-07-01 13:08:59,0
+69,28,17,Corporate,Dispute,Closed,2024-03-04,2026-03-19,2026-03-19 15:08:07,0
+70,42,18,Mergers and Acquisitions,Advisory,Closed,2022-09-22,2024-05-31,2024-05-31 14:36:03,0
+71,22,24,Tax,Compliance,Open,2023-09-25,,2023-09-25 17:49:34,0
+72,26,38,Labor and Employment,Regulatory,Open,2026-09-07,,2026-09-07 08:47:43,0
+73,18,28,Finance,Dispute,Closed,2024-04-21,2025-11-07,2025-11-07 16:01:14,0
+74,19,15,Intellectual Property,Advisory,Closed,2024-08-03,2026-08-26,2026-08-26 10:55:06,0
+75,43,27,Real Estate,Dispute,Closed,2023-07-13,2026-10-04,2026-10-04 12:05:15,0
+76,49,14,Labor and Employment,Advisory,Closed,2022-02-27,2025-10-25,2025-10-25 12:39:32,0
+77,31,7,Intellectual Property,Advisory,Closed,2023-03-18,2024-04-19,2024-04-19 17:05:56,0
+78,45,12,Finance,Compliance,Closed,2025-05-07,2025-05-16,2025-05-16 17:54:16,0
+79,35,31,Intellectual Property,Advisory,Closed,2024-11-05,2025-12-14,2025-12-14 14:16:36,0
+80,9,14,Labor and Employment,Transaction,Closed,2023-05-09,2024-09-15,2024-09-15 10:27:17,0
+81,33,4,Finance,Dispute,Closed,2022-05-10,2022-05-29,2022-05-29 14:29:54,0
+82,41,22,Labor and Employment,Regulatory,Closed,2026-11-01,2026-11-26,2026-11-26 14:41:14,0
+83,3,26,Mergers and Acquisitions,Dispute,Closed,2026-06-21,2026-11-24,2026-11-24 09:52:03,0
+84,49,29,Litigation,Dispute,Closed,2022-06-13,2023-12-06,2023-12-06 09:02:39,0
+85,39,3,Real Estate,Dispute,Closed,2022-06-03,2023-02-19,2023-02-19 14:35:33,0
+86,6,27,Real Estate,Dispute,Closed,2024-02-24,2024-03-12,2024-03-12 13:04:24,0
+87,50,27,Real Estate,Compliance,Closed,2023-05-27,2023-06-10,2023-06-10 13:11:55,0
+88,17,3,Real Estate,Compliance,Closed,2025-11-22,2026-03-14,2026-03-14 17:52:11,0
+89,37,19,Real Estate,Compliance,Closed,2023-08-18,2026-03-29,2026-03-29 14:42:56,0
+90,29,2,Mergers and Acquisitions,Regulatory,Closed,2024-08-15,2024-10-24,2024-10-24 16:28:48,0
+91,3,11,Real Estate,Compliance,Closed,2025-10-24,2026-05-24,2026-05-24 10:47:08,0
+92,10,20,Finance,Dispute,Closed,2023-09-15,2023-12-13,2023-12-13 17:42:42,0
+93,35,11,Real Estate,Compliance,Closed,2022-07-11,2023-12-06,2023-12-06 12:49:04,0
+94,21,25,Corporate,Regulatory,Open,2025-08-26,,2025-08-26 09:19:42,0
+95,44,31,Intellectual Property,Regulatory,Closed,2025-11-11,2026-02-06,2026-02-06 10:22:49,0
+96,18,28,Finance,Dispute,Open,2026-04-07,,2026-04-07 14:59:35,0
+97,30,19,Real Estate,Regulatory,On Hold,2026-11-05,,2026-11-05 17:12:04,0
+98,7,6,Labor and Employment,Transaction,Closed,2024-07-25,2024-11-24,2024-11-24 12:48:52,0
+99,18,7,Intellectual Property,Compliance,Open,2026-01-29,,2026-01-29 10:09:46,0
+100,1,30,Labor and Employment,Dispute,Closed,2022-09-21,2023-05-30,2023-05-30 16:37:27,0

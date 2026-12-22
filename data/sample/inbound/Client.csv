@@ -1,0 +1,20 @@
+client_id,client_name,industry,location,client_since,client_status,updated_at,is_deleted
+56,,Healthcare,"Lewisberg, VA",2026-12-15,Active,2026-12-15 15:54:07,0
+54,Inbound Client 54 LLC,Financial Services,"North Stephenshire, CT",2026-12-10,Active,2026-12-10 17:04:14,0
+62,,Manufacturing,"Petersonberg, IL",2026-12-07,Active,2026-12-07 09:09:23,0
+65,Inbound Client 65 LLC,Manufacturing,"New Jillton, WA",2026-12-05,  ACTIVE ,2026-12-05 09:24:09,0
+58,Inbound Client 58 LLC,Real Estate,,2026-12-14,Active,2026-12-14 10:16:02,0
+33,Galloway LLC,Healthcare,"Mitchellside, TN",2016-05-21,Inactive,2026-12-05 11:18:37,0
+57,Inbound Client 57 LLC,,"North Donnaport, CO",2026-12-03,Active,2026-12-03 09:03:02,0
+61,Inbound Client 61 LLC,Financial Services,"North Stephenshire, CT",2026-12-13,Unknown,2026-12-13 15:02:32,0
+55,Inbound Client 55 LLC,Real Estate,"Lake Deniseville, AR",2026-12-01,Active,2026-12-01 17:21:30,0
+59,Inbound Client 59 LLC,Retail,"Port Leslieview, CA",2026-12-03,  ACTIVE ,2026-12-03 09:44:34,0
+51,Inbound Client 51 LLC,Manufacturing,"North Cynthiaview, AZ",2026-12-01,Active,2026-12-01 13:12:28,0
+37,"Sanchez, Wheeler and Harvey",Technology,"Sandovalshire, NC",2010-05-16,Active,2026-12-06 17:57:27,0
+52,Inbound Client 52 LLC,Energy,"Wrightland, NV",2026-12-13,Active,2026-12-13 10:37:12,0
+64,Inbound Client 64 LLC,Technology,,2026-12-01,Active,2026-12-01 11:01:01,0
+53,Inbound Client 53 LLC,Energy,"Wrightland, NV",2026-12-06,Active,2026-12-06 09:45:10,0
+67,Inbound Client 67 LLC,Retail,"North Donnaport, CO",2026-12-11,Unknown,2026-12-11 09:06:40,0
+66,Inbound Client 66 LLC,Real Estate,"Johnfurt, DC",2026-02-30,Active,2026-12-10 09:52:32,0
+60,Inbound Client 60 LLC,Technology,"New Cynthiaside, VA",2026-02-30,Active,2026-12-09 17:01:44,0
+63,Inbound Client 63 LLC,,"Jasonfort, MO",2026-12-10,Active,2026-12-10 09:06:51,0

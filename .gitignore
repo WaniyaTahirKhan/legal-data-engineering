@@ -1,0 +1,21 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# generated data (reproducible from the seed; only data/sample is committed)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# python / tools
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.log
+
+# CI output
+results/

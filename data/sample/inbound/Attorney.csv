@@ -1,0 +1,18 @@
+attorney_id,attorney_name,practice_area,office_location,hourly_rate,hire_date,employment_status,updated_at,is_deleted
+49,Inbound Attorney 49,Maritime,New York,505.00,2026-12-03,Active,2026-12-03 08:18:37,0
+37,Julie Grant,Litigation,Chicago,465.00,2022-07-20,On Leave,2026-12-13 13:35:53,0
+55,Inbound Attorney 55,Litigation,Washington,-50.00,2026-12-10,Active,2026-12-10 15:26:24,0
+47,Inbound Attorney 47,Mergers and Acquisitions,Philadelphia,705.00,2026-12-08, active,2026-12-08 08:41:28,0
+46,,Finance,New York,905.00,2026-12-02,Active,2026-12-02 17:44:34,0
+54,Inbound Attorney 54,Maritime,Washington,545.00,2026-12-04,Active,2026-12-04 15:20:41,0
+42,Inbound Attorney 42,Real Estate,Boston,715.00,2026-12-12,Active,2026-12-12 15:54:02,0
+45,Inbound Attorney 45,Mergers and Acquisitions,Philadelphia,705.00,2026-12-03,Active,2026-12-03 09:34:11,0
+50,Inbound Attorney 50,Tax,New York,-50.00,2026-12-02,Active,2026-12-02 17:41:27,0
+53,Inbound Attorney 53,Mergers and Acquisitions,Chicago,875.00,13/45/2026,Active,2026-12-12 11:45:06,0
+44,Inbound Attorney 44,Intellectual Property,New York,600.00,2026-12-13,Active,2026-12-13 09:31:21,0
+52,Inbound Attorney 52,Labor and Employment,Washington,800.00,2026-12-02, active,2026-12-02 08:36:29,0
+48,Inbound Attorney 48,Tax,Philadelphia,820.00,13/45/2026,Active,2026-12-01 09:55:30,0
+43,Inbound Attorney 43,Intellectual Property,Philadelphia,795.00,2026-12-08,Active,2026-12-08 15:33:12,0
+41,Inbound Attorney 41,Tax,Washington,885.00,2026-12-05,Active,2026-12-05 17:00:35,0
+17,Jeffrey Rush,Corporate,Washington,545.00,2018-11-22,Active,2026-12-15 16:18:19,0
+51,,Corporate,Chicago,540.00,2026-12-14,Active,2026-12-14 14:11:22,0

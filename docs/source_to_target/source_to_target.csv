@@ -1,0 +1,66 @@
+target_table,target_column,source_table,source_column,transformation
+DimDate,date_key,,,yyyymmdd; -1 means no date
+DimDate,full_date,,,Generated calendar
+DimDate,calendar_year,,,Derived
+DimDate,calendar_quarter,,,Derived
+DimDate,month_number,,,Derived
+DimDate,month_name,,,Derived
+DimDate,is_weekday,,,Derived
+DimPracticeArea,practice_area_key,,,Surrogate key
+DimPracticeArea,practice_area,PracticeArea,practice_area,"Trimmed, standard casing"
+DimPracticeArea,practice_group,PracticeArea,practice_group,Copied
+DimClient,client_key,,,Surrogate key
+DimClient,client_id,Client,client_id,Business key
+DimClient,client_name,Client,client_name,Type 1: overwrite
+DimClient,industry,Client,industry,Type 2
+DimClient,location,Client,location,Type 2
+DimClient,client_since,Client,client_since,Type 1
+DimClient,client_status,Client,client_status,Type 2
+DimClient,valid_from,,,"1900-01-01 for the first version, then date of the source updated_at"
+DimClient,valid_to,,,Exclusive; 9999-12-31 while current
+DimClient,is_current,,,1 for the latest version
+DimAttorney,attorney_key,,,Surrogate key
+DimAttorney,attorney_id,Attorney,attorney_id,Business key
+DimAttorney,attorney_name,Attorney,attorney_name,Type 1: overwrite
+DimAttorney,practice_area_key,Attorney,practice_area,Lookup on name; Type 2
+DimAttorney,office_location,Attorney,office_location,Type 2
+DimAttorney,hourly_rate,Attorney,hourly_rate,Type 2
+DimAttorney,hire_date,Attorney,hire_date,Type 1
+DimAttorney,employment_status,Attorney,employment_status,Type 2
+DimAttorney,valid_from,,,"1900-01-01 for the first version, then date of the source updated_at"
+DimAttorney,valid_to,,,Exclusive; 9999-12-31 while current
+DimAttorney,is_current,,,1 for the latest version
+DimMatter,matter_key,,,Surrogate key
+DimMatter,matter_id,Matter,matter_id,Business key
+DimMatter,practice_area_key,Matter,practice_area,Lookup on name (snowflake)
+DimMatter,client_key,Matter,client_id,Current client version; Type 1
+DimMatter,lead_attorney_key,Matter,lead_attorney_id,Current attorney version; Type 1
+DimMatter,matter_type,Matter,matter_type,Copied
+DimMatter,matter_status,Matter,matter_status,Type 1
+DimMatter,open_date,Matter,open_date,Copied
+DimMatter,close_date,Matter,close_date,Copied
+FactTimeEntries,time_entry_id,TimeEntry,time_entry_id,"Degenerate key, unique"
+FactTimeEntries,date_key,TimeEntry,entry_date,yyyymmdd
+FactTimeEntries,matter_key,TimeEntry,matter_id,Lookup on business key
+FactTimeEntries,client_key,Matter,client_id,Client version valid on entry_date
+FactTimeEntries,attorney_key,TimeEntry,attorney_id,Attorney version valid on entry_date
+FactTimeEntries,hours_worked,TimeEntry,hours_worked,Copied
+FactTimeEntries,billing_rate,TimeEntry,billing_rate,Not additive
+FactTimeEntries,billable_status,TimeEntry,billable_status,Copied
+FactTimeEntries,billable_amount,,,"hours_worked x billing_rate if Billable, else 0"
+FactBilling,invoice_id,Invoice,invoice_id,"Degenerate key, unique"
+FactBilling,invoice_date_key,Invoice,invoice_date,yyyymmdd
+FactBilling,payment_date_key,Invoice,payment_date,yyyymmdd; -1 while unpaid
+FactBilling,matter_key,Invoice,matter_id,Lookup on business key
+FactBilling,client_key,Invoice,client_id,Client version valid on invoice_date
+FactBilling,invoice_amount,Invoice,invoice_amount,Copied
+FactBilling,payment_status,Invoice,payment_status,Copied
+FactBilling,outstanding_amount,,,"0 if Paid, else invoice_amount"
+FactMatterActivity,activity_id,MatterActivity,activity_id,"Degenerate key, unique"
+FactMatterActivity,date_key,MatterActivity,activity_date,yyyymmdd
+FactMatterActivity,matter_key,MatterActivity,matter_id,Lookup on business key
+FactMatterActivity,client_key,Matter,client_id,Client version valid on activity_date
+FactMatterActivity,attorney_key,MatterActivity,attorney_id,Attorney version valid on activity_date
+FactMatterActivity,activity_type,MatterActivity,activity_type,Copied
+FactMatterActivity,activity_description,MatterActivity,activity_description,Copied
+FactMatterActivity,activity_count,,,Always 1

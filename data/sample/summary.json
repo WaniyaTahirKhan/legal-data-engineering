@@ -1,0 +1,31 @@
+{
+  "seed": 42,
+  "scale": 0.002,
+  "source_rows": {
+    "PracticeArea": 8,
+    "Client": 50,
+    "Attorney": 40,
+    "Matter": 100,
+    "TimeEntry": 700,
+    "Invoice": 250,
+    "MatterActivity": 150
+  },
+  "inbound_rows": {
+    "Client": 19,
+    "Attorney": 17,
+    "Matter": 17,
+    "TimeEntry": 21,
+    "Invoice": 19,
+    "MatterActivity": 17
+  },
+  "corrupted_rows_by_rule": {
+    "DQ1": 12,
+    "DQ2": 12,
+    "DQ3": 4,
+    "DQ4": 12,
+    "DQ5": 12,
+    "DQ6": 12,
+    "DQ7": 2,
+    "DQ8": 12
+  }
+}

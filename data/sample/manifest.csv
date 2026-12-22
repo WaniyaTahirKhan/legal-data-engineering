@@ -1,0 +1,79 @@
+entity,row_number,business_key,rule_id,column_name,bad_value,expected_action
+Client,1,56,DQ2,client_name,,reject
+Client,3,62,DQ2,client_name,,reject
+Client,4,65,DQ4,client_status,  ACTIVE ,repair
+Client,5,58,DQ3,location,,flag
+Client,6,33,DQ1,client_id,33,reject
+Client,7,57,DQ3,industry,,flag
+Client,8,61,DQ8,client_status,Unknown,reject
+Client,10,59,DQ4,client_status,  ACTIVE ,repair
+Client,12,37,DQ1,client_id,37,reject
+Client,14,64,DQ3,location,,flag
+Client,16,67,DQ8,client_status,Unknown,reject
+Client,17,66,DQ5,client_since,2026-02-30,reject
+Client,18,60,DQ5,client_since,2026-02-30,reject
+Client,19,63,DQ3,industry,,flag
+Attorney,1,49,DQ6,practice_area,Maritime,reject
+Attorney,2,37,DQ1,attorney_id,37,reject
+Attorney,3,55,DQ8,hourly_rate,-50.00,reject
+Attorney,4,47,DQ4,employment_status, active,repair
+Attorney,5,46,DQ2,attorney_name,,reject
+Attorney,6,54,DQ6,practice_area,Maritime,reject
+Attorney,9,50,DQ8,hourly_rate,-50.00,reject
+Attorney,10,53,DQ5,hire_date,13/45/2026,reject
+Attorney,12,52,DQ4,employment_status, active,repair
+Attorney,13,48,DQ5,hire_date,13/45/2026,reject
+Attorney,16,17,DQ1,attorney_id,17,reject
+Attorney,17,51,DQ2,attorney_name,,reject
+Matter,2,107,DQ4,matter_status,OPEN  ,repair
+Matter,3,91,DQ1,matter_id,91,reject
+Matter,4,114,DQ6,client_id,999999999,reject
+Matter,5,106,DQ2,client_id,,reject
+Matter,6,49,DQ1,matter_id,49,reject
+Matter,7,115,DQ8,matter_status,Lost,reject
+Matter,8,108,DQ5,open_date,2099-01-01,reject
+Matter,9,109,DQ6,client_id,999999999,reject
+Matter,11,112,DQ4,matter_status,OPEN  ,repair
+Matter,12,113,DQ5,open_date,2099-01-01,reject
+Matter,13,111,DQ2,client_id,,reject
+Matter,15,110,DQ8,matter_status,Lost,reject
+TimeEntry,3,709,DQ4,billable_status,BILLABLE ,repair
+TimeEntry,4,708,DQ2,entry_date,,reject
+TimeEntry,5,309,DQ1,time_entry_id,309,reject
+TimeEntry,6,719,DQ8,hours_worked,30.00,reject
+TimeEntry,7,710,DQ5,entry_date,2026-13-01,reject
+TimeEntry,8,711,DQ6,matter_id,999999999,reject
+TimeEntry,9,712,DQ6,attorney_id,999999999,reject
+TimeEntry,10,717,DQ6,matter_id,999999999,reject
+TimeEntry,11,715,DQ4,billable_status,BILLABLE ,repair
+TimeEntry,15,718,DQ6,attorney_id,999999999,reject
+TimeEntry,17,714,DQ2,entry_date,,reject
+TimeEntry,18,713,DQ8,hours_worked,30.00,reject
+TimeEntry,19,716,DQ5,entry_date,2026-13-01,reject
+TimeEntry,21,137,DQ1,time_entry_id,137,reject
+Invoice,2,267,DQ8,invoice_amount,-500.00,reject
+Invoice,4,260,DQ7,client_id,10,reject
+Invoice,5,257,DQ4,payment_status, pending,repair
+Invoice,6,263,DQ4,payment_status, pending,repair
+Invoice,8,266,DQ7,client_id,29,reject
+Invoice,9,258,DQ5,invoice_date,not a date,reject
+Invoice,10,256,DQ2,invoice_amount,,reject
+Invoice,12,223,DQ1,invoice_id,223,reject
+Invoice,13,207,DQ1,invoice_id,207,reject
+Invoice,14,259,DQ6,matter_id,999999999,reject
+Invoice,15,264,DQ5,invoice_date,not a date,reject
+Invoice,16,261,DQ8,invoice_amount,-500.00,reject
+Invoice,18,265,DQ6,matter_id,999999999,reject
+Invoice,19,262,DQ2,invoice_amount,,reject
+MatterActivity,2,160,DQ8,activity_type,Nap,reject
+MatterActivity,3,156,DQ2,activity_date,,reject
+MatterActivity,4,158,DQ5,activity_date,2026-02-30 10:00:00,reject
+MatterActivity,5,165,DQ8,activity_type,Nap,reject
+MatterActivity,6,163,DQ5,activity_date,2026-02-30 10:00:00,reject
+MatterActivity,7,162,DQ4,activity_type,  MEETING,repair
+MatterActivity,8,157,DQ4,activity_type,  MEETING,repair
+MatterActivity,10,161,DQ2,activity_date,,reject
+MatterActivity,11,159,DQ6,matter_id,999999999,reject
+MatterActivity,12,164,DQ6,matter_id,999999999,reject
+MatterActivity,13,69,DQ1,activity_id,69,reject
+MatterActivity,16,12,DQ1,activity_id,12,reject

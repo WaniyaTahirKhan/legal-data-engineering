@@ -1,0 +1,41 @@
+attorney_id,attorney_name,practice_area,office_location,hourly_rate,hire_date,employment_status,updated_at,is_deleted
+1,Rachel Jenkins,Corporate,Philadelphia,770.00,2009-10-01,Active,2009-10-01 09:47:29,0
+2,Nancy Wright,Mergers and Acquisitions,Philadelphia,960.00,2005-09-06,Active,2005-09-06 14:10:36,0
+3,Michael Reyes,Real Estate,Boston,715.00,2013-12-24,Active,2013-12-24 16:10:00,0
+4,John Gonzalez,Finance,Philadelphia,945.00,2006-07-29,Active,2006-07-29 11:20:25,0
+5,Hannah Hoover,Litigation,Philadelphia,875.00,2008-02-15,Active,2008-02-15 16:04:01,0
+6,Courtney Keller,Labor and Employment,Washington,800.00,2014-01-23,Active,2014-01-23 09:46:56,0
+7,Donald Jones,Intellectual Property,Washington,1000.00,2005-07-27,Active,2005-07-27 12:18:11,0
+8,Heather Hicks,Tax,Philadelphia,820.00,2006-11-13,Active,2006-11-13 16:50:26,0
+9,Sarah Rivera,Corporate,Philadelphia,680.00,2015-10-19,Active,2015-10-19 08:02:21,0
+10,Shawn Green,Mergers and Acquisitions,Philadelphia,705.00,2013-10-04,Active,2013-10-04 13:11:34,0
+11,Victoria Johnson,Real Estate,Washington,675.00,2014-06-28,Active,2014-06-28 11:27:25,0
+12,Haley Hartman,Finance,Boston,740.00,2011-08-28,Active,2011-08-28 17:52:13,0
+13,William Wilson,Litigation,Boston,970.00,2006-05-15,Active,2006-05-15 17:40:07,0
+14,Cheryl Williams,Labor and Employment,Washington,880.00,2008-07-13,Active,2008-07-13 09:27:30,0
+15,Joseph Drake,Intellectual Property,Washington,500.00,2024-02-05,Active,2024-02-05 15:21:01,0
+16,Teresa Mclaughlin,Tax,Chicago,920.00,2007-09-10,Departed,2026-09-18 08:43:24,0
+17,Jeffrey Rush,Corporate,Washington,545.00,2018-11-22,Active,2018-11-22 12:44:49,0
+18,Lisa Alvarado,Mergers and Acquisitions,New York,820.00,2009-08-01,Active,2009-08-01 12:20:42,0
+19,Steven Hunter,Real Estate,New York,710.00,2010-12-16,Active,2010-12-16 09:19:14,0
+20,Erika Terry,Finance,Washington,985.00,2005-03-18,Active,2005-03-18 09:49:12,0
+21,Cheryl Ortega,Litigation,Washington,910.00,2006-08-24,Active,2006-08-24 09:15:08,0
+22,Paul Thompson,Labor and Employment,New York,505.00,2024-09-20,Active,2024-09-20 10:52:18,0
+23,Jennifer Bass,Intellectual Property,New York,600.00,2014-10-30,Active,2014-10-30 17:37:44,0
+24,Daniel Floyd,Tax,Washington,885.00,2005-03-06,Active,2005-03-06 13:27:00,0
+25,Erica Ramos,Corporate,Chicago,540.00,2019-11-18,Active,2019-11-18 10:49:47,0
+26,Kayla Leon,Mergers and Acquisitions,Chicago,875.00,2011-02-10,Active,2011-02-10 14:14:31,0
+27,Nancy Hopkins,Real Estate,New York,805.00,2009-07-26,Active,2009-07-26 08:55:29,0
+28,Matthew Harvey,Finance,New York,905.00,2007-01-27,Active,2007-01-27 08:48:09,0
+29,Trevor Young,Litigation,Chicago,940.00,2005-01-30,Active,2005-01-30 16:02:36,0
+30,Robert Hernandez,Labor and Employment,Washington,595.00,2017-05-17,Active,2017-05-17 08:10:33,0
+31,William Carr,Intellectual Property,Chicago,820.00,2007-07-06,Active,2007-07-06 10:41:45,0
+32,Joy Mercado,Tax,New York,670.00,2014-08-22,Active,2014-08-22 14:38:17,0
+33,Michelle Cruz,Corporate,Boston,420.00,2025-03-01,On Leave,2025-03-01 12:32:33,0
+34,Charles Watts,Mergers and Acquisitions,Washington,530.00,2019-12-17,Active,2019-12-17 15:23:52,0
+35,Shannon Mcclure,Real Estate,Chicago,645.00,2018-12-03,Active,2018-12-03 11:13:23,0
+36,Colleen Brock,Finance,Chicago,330.00,2024-10-08,Active,2024-10-08 14:02:50,0
+37,Julie Grant,Litigation,Chicago,465.00,2022-07-20,On Leave,2022-07-20 09:58:04,0
+38,Barbara Anderson,Labor and Employment,Philadelphia,795.00,2013-07-31,Active,2013-07-31 12:02:57,0
+39,Joseph Hansen,Intellectual Property,Philadelphia,795.00,2009-06-23,Active,2009-06-23 12:08:35,0
+40,Pedro Ramos,Tax,Chicago,885.00,2010-01-01,Active,2010-01-01 15:15:13,0
