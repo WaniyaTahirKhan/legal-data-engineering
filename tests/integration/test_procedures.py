@@ -58,7 +58,7 @@ def test_failure_is_rolled_back_and_logged(auto_cursor):
         with pytest.raises(pyodbc.Error):
             run_procedure(auto_cursor)
     finally:
-        auto_cursor.execute("ALTER TABLE etl.dq_issue DROP CONSTRAINT CK_test")
+        auto_cursor.execute("ALTER TABLE etl.dq_issue DROP CONSTRAINT IF EXISTS CK_test")
     status, message = auto_cursor.execute(
         "SELECT TOP (1) status, error_message FROM etl.run_log ORDER BY run_id DESC").fetchone()
     assert status == "Failed" and "CK_test" in message
