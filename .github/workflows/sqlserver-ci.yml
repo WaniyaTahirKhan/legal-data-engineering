@@ -67,6 +67,7 @@ jobs:
 
       - name: Generate synthetic data
         run: python -m python.generators.run --scale "$DATA_SCALE" --out "$DATA_DIR"
+
       - name: Create database objects
         run: |
           set -o pipefail
@@ -87,6 +88,12 @@ jobs:
 
       - name: Integration tests
         run: pytest tests/integration -v --junitxml=results/integration.xml 2>&1 | tee results/integration.log; exit ${PIPESTATUS[0]}
+
+      - name: Diagnose known error-handling issue
+        run: python -m python.utilities.diagnose_rollback
+
+      - name: Run the Python ETL
+        run: python -m python.transformations.etl "$DATA_DIR" data/processed
 
       - name: Summarize and collect logs
         if: always()

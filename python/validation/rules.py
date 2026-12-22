@@ -71,8 +71,8 @@ def check_row(entity, row, parents):
     return ("DQ4" if repaired else None), clean
 
 
-def validate(root):
-    """Return (issues, accepted_counts). issues = [(entity, row_number, rule_id)]."""
+def classify(root):
+    """Return (source, issues, accepted). accepted = {entity: [cleaned rows]}."""
     root = Path(root)
     source = {e: read(root / "source" / f"{e}.csv") for e in ["PracticeArea", *ORDER]}
     parents = {"PracticeArea": {r["practice_area"]: None for r in source["PracticeArea"]}}
@@ -88,7 +88,7 @@ def validate(root):
             if row[key] not in newest or row["updated_at"] > newest[row[key]][0]:
                 newest[row[key]] = (row["updated_at"], number)
         new_parents = {}
-        accepted[entity] = 0
+        accepted[entity] = []
         for number, row in enumerate(rows, 1):
             if row[key] in parents[entity] or newest[row[key]][1] != number:
                 issues.append((entity, number, "DQ1"))
@@ -97,10 +97,16 @@ def validate(root):
             if rule:
                 issues.append((entity, number, rule))
             if rule in (None, "DQ3", "DQ4"):
-                accepted[entity] += 1
+                accepted[entity].append(clean)
                 new_parents[clean[key]] = clean.get("client_id")
         parents[entity].update(new_parents)
-    return issues, accepted
+    return source, issues, accepted
+
+
+def validate(root):
+    """Return (issues, accepted_counts). issues = [(entity, row_number, rule_id)]."""
+    _, issues, accepted = classify(root)
+    return issues, {entity: len(rows) for entity, rows in accepted.items()}
 
 
 if __name__ == "__main__":

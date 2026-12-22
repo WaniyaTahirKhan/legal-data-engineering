@@ -2,6 +2,17 @@
 
 Portfolio project for a **fictional** law firm. All data is synthetic.
 
+## Dashboard
+Streamlit on a DuckDB star schema built from the Python ETL output. All data is synthetic.
+
+![Law firm analytics dashboard](docs/images/dashboard.png)
+
+Run it (Python 3.11+): `sh run_dashboard.sh`
+
+**Working today:** synthetic data generator → validation and Python ETL (446,216 output rows at full volume) → DuckDB warehouse (5 dimensions, 3 facts, initial full load) → Streamlit dashboard. A SQL Server source database and validation procedure also run in GitHub Actions.
+
+**Design only, not built:** SSIS, Azure Data Factory, Microsoft Fabric / OneLake, Power BI, incremental loads and SCD2 history.
+
 ## Business problem
 Client, matter, attorney, billing, time-entry and activity data is fragmented,
 duplicated and consolidated by hand, with limited history and slow reporting.
@@ -21,16 +32,18 @@ flowchart LR
 ```
 
 ## Stack
-Python, SQL Server, SSIS, Azure Data Factory, Microsoft Fabric / OneLake, Power BI, Git.
+Used: Python, DuckDB, Streamlit, SQL Server, T-SQL, GitHub Actions, pytest, Git.
 
 ## Status
-| Phase | Status |
+| Area | Status |
 |---|---|
-| 1 Environment and repository | Skeleton built; your machine not yet checked |
-| 2 Requirements and data modeling | Drafted; schema not yet validated on SQL Server |
-| 3 Synthetic data generation | Built and tested in Python; [results](docs/testing/phase3_results.md) |
-| 4 SQL Server source database | Written; [not yet executed](docs/testing/phase4_sqlserver.md) |
-| 5-11 SSIS through portfolio write-up | Not started |
+| Requirements, data model, mappings, lineage | Documented |
+| Synthetic data and data-quality rules | Built and tested; [results](docs/testing/phase3_results.md) |
+| Python ETL | Built and tested; full load only |
+| DuckDB warehouse | Built and tested; one version per dimension row |
+| Streamlit dashboard | Built; runs locally |
+| SQL Server source database | Runs in GitHub Actions on a 2% sample; one error-handling test is a [known issue](tests/integration/test_procedures.py) |
+| SSIS, Data Factory, Fabric, Power BI, performance benchmarks | Not built |
 
 ## Data sources, data model, ETL workflow
 - [Business requirements](docs/business_requirements.md)
